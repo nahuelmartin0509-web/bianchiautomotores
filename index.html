@@ -3,230 +3,542 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VantageStack | Build. Automate. Rank.</title>
+    <title>Bianchi Automotores | Vehículos Seleccionados en Tucumán</title>
+    <meta name="description" content="Bianchi Automotores — Agencia de compra y venta de vehículos usados en San Miguel de Tucumán. Financiación disponible. Garantía de procedencia.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-    <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-    <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- =============================================
-         PRELOADER (Tech Blink Effect)
-    ============================================== -->
-    <div id="preloader">
-        <img src="LOGO.png" alt="VantageStack" id="preloader-logo" width="280">
-    </div>
+    <!-- =============== NAVBAR =============== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#inicio" class="nav-logo">
+                <img src="LOGO.png" alt="Bianchi Automotores">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#nosotros">Quiénes Somos</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#financiacion">Financiación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li>
+                    <a href="https://wa.link/vwqf84" target="_blank" class="nav-wa-btn">
+                        <i class="fab fa-whatsapp"></i> Consultar
+                    </a>
+                </li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
 
-    <!-- =============================================
-         PHASE 1: GLOBAL FLUID BACKGROUND
-         Flows seamlessly behind every section
-    ============================================== -->
-    <div id="bg">
-        <div class="orb o1"></div>
-        <div class="orb o2"></div>
-        <div class="orb o3"></div>
-        <div class="orb o4"></div>
-    </div>
-
-    <!-- CORNER BRANDING -->
-    <div id="corner-logo">VANTAGESTACK</div>
-
-    <!-- =============================================
-         PHASE 2: HERO SECTION & WEBGL LENS
-    ============================================== -->
-    <section id="hero">
-        <!-- WebGL Canvas for Desktop Lens Effect -->
-        <canvas id="hero-canvas"></canvas>
-        
-        <!-- Native Text Elements (Mobile Fallback / WebGL Hidden) -->
+    <!-- =============== HERO =============== -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <picture>
+                <source media="(max-width: 768px)" srcset="BANNERMOVIL.jpeg">
+                <img src="BANNER2.jpeg" alt="Bianchi Automotores" class="hero-img">
+            </picture>
+            <div class="hero-overlay"></div>
+        </div>
         <div class="hero-content">
-            <h1>VANTAGESTACK</h1>
-            <p>CONSTRUYE. AUTOMATIZA. POSICIONA.</p>
-        </div>
-
-        <!-- Scroll Indicator -->
-        <div class="scroll-indicator">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                <polyline points="7 10 12 15 17 10"></polyline>
-            </svg>
-        </div>
-    </section>
-
-    <!-- =============================================
-         CINEMATIC VIDEO SHOWCASE
-    ============================================== -->
-    <section id="video-showcase">
-        <div class="container text-center">
-            <h2 class="video-heading">Experiencias digitales diseñadas para generar ingresos.</h2>
-            <div class="video-wrapper">
-                <video src="./CATH.mp4" autoplay loop muted playsinline class="cinematic-video"></video>
+            <span class="hero-badge">San Miguel de Tucumán</span>
+            <h1 class="hero-title">TU PRÓXIMO AUTO<br><span class="hero-accent">TE ESTÁ ESPERANDO</span></h1>
+            <p class="hero-sub">Vehículos seleccionados con garantía de procedencia. Atención personalizada y financiación a tu medida.</p>
+            <div class="hero-btns">
+                <a href="#catalogo" class="btn-gold">Ver catálogo</a>
+                <a href="https://wa.link/vwqf84" target="_blank" class="btn-wa">
+                    <i class="fab fa-whatsapp"></i> Consultar ahora
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-n">+10</span><span class="stat-l">Años de experiencia</span></div>
+                <div class="stat-div"></div>
+                <div class="stat"><span class="stat-n">100%</span><span class="stat-l">Garantía procedencia</span></div>
+                <div class="stat-div"></div>
+                <div class="stat"><span class="stat-n">Fácil</span><span class="stat-l">Financiación</span></div>
             </div>
         </div>
-    </section>
-
-    <!-- =============================================
-         PHASE 3: PORTFOLIO SHOWCASE
-         Horizontal Scroll & Image Fidelity
-    ============================================== -->
-    <section id="portfolio-pin">
-        <div id="portfolio-track">
-            <!-- 9 Image Cards with object-fit: contain and info overlays -->
-            <div class="p-card">
-                <img src="ejemplo1.webp" alt="Rediseño de Plataforma SaaS">
-                <div class="p-info">
-                    <h3>Rediseño de Plataforma SaaS</h3>
-                    <p>Rediseñado para retención y claridad.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo2.webp" alt="Lanzamiento de E-commerce">
-                <div class="p-info">
-                    <h3>Lanzamiento de E-commerce</h3>
-                    <p>Un lanzamiento de tienda impecable centrado en conversiones.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo3.webp" alt="SEO Basado en Datos">
-                <div class="p-info">
-                    <h3>SEO Basado en Datos</h3>
-                    <p>Dominando la intención de búsqueda y los rankings del nicho.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo4.webp" alt="Flujo de Automatización CRM">
-                <div class="p-info">
-                    <h3>Flujo de Automatización CRM</h3>
-                    <p>Eliminando la entrada manual de datos a gran escala.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo5.webp" alt="Web App Fintech">
-                <div class="p-info">
-                    <h3>Web App Fintech</h3>
-                    <p>Paneles financieros seguros y ultra rápidos.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo6.webp" alt="Generación de Leads B2B">
-                <div class="p-info">
-                    <h3>Generación de Leads B2B</h3>
-                    <p>Arquitecturas de embudo automatizado de alta conversión.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo7.webp" alt="Sistema de Identidad de Marca">
-                <div class="p-info">
-                    <h3>Sistema de Identidad de Marca</h3>
-                    <p>Creando experiencias digitales premium para marcas.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo8.webp" alt="E-commerce Headless">
-                <div class="p-info">
-                    <h3>E-commerce Headless</h3>
-                    <p>Arquitectura desacoplada extremadamente rápida.</p>
-                </div>
-            </div>
-            <div class="p-card">
-                <img src="ejemplo9.webp" alt="Portal de Integración de IA">
-                <div class="p-info">
-                    <h3>Portal de Integración de IA</h3>
-                    <p>Conectando modelos de lenguaje directamente con la lógica de negocio.</p>
-                </div>
-            </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
         </div>
     </section>
 
-    <!-- =============================================
-         PHASE 4: ECOSYSTEM PLACEHOLDER
-    ============================================== -->
-    <section id="ecosystem">
+    <!-- =============== QUIÉNES SOMOS =============== -->
+    <section class="about" id="nosotros">
         <div class="container">
-            <h2>Integrado con las Plataformas Líderes del Mundo</h2>
-            <div class="logo-row">
-                <!-- Google - Inline SVG (High-Fidelity) -->
-                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="partner-icon p-google" aria-label="Google">
-                    <path fill="currentColor" d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/>
-                </svg>
-
-                <img src="https://cdn.simpleicons.org/shopify/a3a3a3" data-gray-src="https://cdn.simpleicons.org/shopify/a3a3a3" data-color-src="https://cdn.simpleicons.org/shopify/96BF48" alt="Shopify" class="partner-icon" />
-                
-                <img src="https://cdn.simpleicons.org/whatsapp/a3a3a3" data-gray-src="https://cdn.simpleicons.org/whatsapp/a3a3a3" data-color-src="https://cdn.simpleicons.org/whatsapp/25D366" alt="WhatsApp" class="partner-icon" />
-                <img src="https://cdn.simpleicons.org/telegram/a3a3a3" data-gray-src="https://cdn.simpleicons.org/telegram/a3a3a3" data-color-src="https://cdn.simpleicons.org/telegram/26A5E4" alt="Telegram" class="partner-icon" />
-                <img src="https://cdn.simpleicons.org/meta/a3a3a3" data-gray-src="https://cdn.simpleicons.org/meta/a3a3a3" data-color-src="https://cdn.simpleicons.org/meta/0668E1" alt="Meta" class="partner-icon" />
-                <img src="https://cdn.simpleicons.org/instagram/a3a3a3" data-gray-src="https://cdn.simpleicons.org/instagram/a3a3a3" data-color-src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" class="partner-icon" />
-                <img src="https://cdn.simpleicons.org/youtube/a3a3a3" data-gray-src="https://cdn.simpleicons.org/youtube/a3a3a3" data-color-src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube" class="partner-icon" />
+            <div class="about-grid">
+                <div class="about-text" data-aos="fade-right">
+                    <span class="section-tag">Nuestra empresa</span>
+                    <h2 class="section-title">BIANCHI<br>AUTOMOTORES</h2>
+                    <p>Somos una agencia de compra y venta de vehículos ubicada en San Miguel de Tucumán, dedicada a ofrecer automóviles usados y seleccionados con <strong>garantía de procedencia</strong>, atención personalizada y asesoramiento durante todo el proceso.</p>
+                    <p>Nos enfocamos en generar confianza mediante un trato cercano, transparencia y una experiencia de compra <strong>simple y segura</strong>. Nuestro catálogo incluye vehículos de distintas marcas adaptándose a diferentes presupuestos.</p>
+                    <div class="about-values">
+                        <div class="value-item"><span class="val-icon">✓</span> Vehículos seleccionados</div>
+                        <div class="value-item"><span class="val-icon">✓</span> Atención personalizada</div>
+                        <div class="value-item"><span class="val-icon">✓</span> Gestión transparente</div>
+                        <div class="value-item"><span class="val-icon">✓</span> Financiación disponible</div>
+                        <div class="value-item"><span class="val-icon">✓</span> Parte de pago</div>
+                        <div class="value-item"><span class="val-icon">✓</span> Stock actualizado</div>
+                    </div>
+                </div>
+                <div class="about-cards" data-aos="fade-left">
+                    <div class="about-card">
+                        <div class="about-card-icon">🚗</div>
+                        <h3>COMPRA & VENTA</h3>
+                        <p>Gestionamos la compra y venta de tu vehículo de forma rápida, segura y sin complicaciones.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">📋</div>
+                        <h3>TASACIÓN</h3>
+                        <p>Tasamos tu auto usado con criterio profesional y transparente para que obtengas el mejor valor.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">💳</div>
+                        <h3>FINANCIACIÓN</h3>
+                        <p>Accedé a opciones de financiación adaptadas a tu situación y presupuesto.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="about-card-icon">🤝</div>
+                        <h3>ASESORAMIENTO</h3>
+                        <p>Te acompañamos en cada paso del proceso con atención cercana y profesional.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- =============================================
-         PHASE 4: FOOTER & CONTACT (Canchero Edition)
-    ============================================== -->
-    <footer id="site-footer">
-        <div class="container footer-layout">
-            <div class="footer-left">
-                <h2>¿Listo para automatizar tu éxito?</h2>
-                <form id="contact-form">
-                    <input type="text" name="name" placeholder="Nombre" required class="field">
-                    <input type="email" name="email" placeholder="Correo electrónico" required class="field">
-                    <input type="text" name="company" placeholder="Empresa" required class="field">
-                    <button type="submit" class="btn submit-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/nahuelmartin0509/30min'});return false;">Agenda tu Consulta Hoy</button>
-                </form>
+    <!-- =============== CATÁLOGO =============== -->
+    <section class="catalog" id="catalogo">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag dark">Unidades disponibles</span>
+                <h2 class="section-title dark">CATÁLOGO</h2>
+                <p class="section-sub">Stock actualizado con garantía de procedencia. Consultá disponibilidad y precio directamente.</p>
             </div>
-            
-            <div class="footer-right">
-                <div class="footer-col availability">
-                    <h4>DISPONIBLE EN</h4>
-                    <ul>
-                        <li><span class="dot"></span>Argentina</li>
-                        <li><span class="dot"></span>USA</li>
-                        <li><span class="dot"></span>CANADA</li>
-                        <li><span class="dot"></span>MEXICO</li>
-                        <li class="world">MUNDO</li>
-                    </ul>
+
+            <div class="catalog-grid" id="catalogGrid">
+
+                <!-- Auto 1 -->
+                <div class="cat-card" data-aos="fade-up">
+                    <div class="cat-img-wrap">
+                        <img src="CAT1.png" alt="Volkswagen Gol Trend">
+                        <span class="cat-badge">Disponible</span>
+                        <span class="cat-watermark">Bianchi Automotores</span>
+                        <div class="cat-overlay">
+                            <p class="cat-ov-brand">Volkswagen</p>
+                            <h3 class="cat-ov-name">GOL TREND<br><small>5 PUERTAS</small></h3>
+                        </div>
+                    </div>
+                    <div class="cat-info">
+                        <div class="cat-brand">Volkswagen</div>
+                        <p class="cat-model">Gol Trend <span>5 Puertas · Nafta 1.6</span></p>
+                        <a href="https://wa.link/vwqf84" target="_blank" class="btn-cat-wa">
+                            <i class="fab fa-whatsapp"></i> Quiero información
+                        </a>
+                    </div>
                 </div>
-                
-                <div class="footer-col links">
-                    <h4>REDES</h4>
-                    <ul>
-                        <li><a href="https://www.instagram.com/vantage.stack/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                        <li><a href="#">LinkedIn</a></li>
-                        <li><a href="#">YouTube</a></li>
-                    </ul>
-                    
-                    <h4 style="margin-top:2.5rem;">CONTACTO</h4>
-                    <ul>
-                        <li><a href="mailto:info@vantagestack.online">info@vantagestack.online</a></li>
-                    </ul>
-                    
-                    <h4 style="margin-top:2.5rem;">FUNDADOR</h4>
-                    <ul>
-                        <li><a href="https://www.instagram.com/_mart.os/" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; gap: 8px;">
-                            <img src="https://cdn.simpleicons.org/instagram/ffffff" width="18" height="18" alt="Instagram" /> Nahuel Martin Lucena
-                        </a></li>
-                    </ul>
+
+                <!-- Auto 2 -->
+                <div class="cat-card" data-aos="fade-up" style="--delay:0.08s">
+                    <div class="cat-img-wrap">
+                        <img src="CAT2.png" alt="Fiat Cronos Drive GSE 2022">
+                        <span class="cat-badge">Disponible</span>
+                        <span class="cat-watermark">Bianchi Automotores</span>
+                        <div class="cat-overlay">
+                            <p class="cat-ov-brand">Fiat</p>
+                            <h3 class="cat-ov-name">CRONOS DRIVE GSE<br><small>MOD. 2022</small></h3>
+                        </div>
+                    </div>
+                    <div class="cat-info">
+                        <div class="cat-brand">Fiat</div>
+                        <p class="cat-model">Cronos Drive GSE <span>Año 2022 · Nafta GSE 1.3</span></p>
+                        <a href="https://wa.link/vwqf84" target="_blank" class="btn-cat-wa">
+                            <i class="fab fa-whatsapp"></i> Quiero información
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Placeholder 3 -->
+                <div class="cat-card catalog-extra" data-aos="fade-up" style="--delay:0.16s">
+                    <div class="cat-img-wrap placeholder-img">
+                        <span class="cat-badge prox-badge"><i class="fas fa-car"></i> Próximamente</span>
+                        <div class="placeholder-inner">
+                            <i class="fas fa-car"></i>
+                        </div>
+                        <div class="cat-overlay">
+                            <p class="cat-ov-brand">—</p>
+                            <h3 class="cat-ov-name">PRÓXIMAMENTE<br><small>NUEVA UNIDAD</small></h3>
+                        </div>
+                    </div>
+                    <div class="cat-info">
+                        <div class="cat-brand">—</div>
+                        <p class="cat-model">Nueva unidad <span>Stock actualizado permanentemente</span></p>
+                        <a href="https://wa.link/vwqf84" target="_blank" class="btn-cat-wa">
+                            <i class="fab fa-whatsapp"></i> Consultar stock
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Placeholder 4 -->
+                <div class="cat-card catalog-extra" data-aos="fade-up" style="--delay:0.24s">
+                    <div class="cat-img-wrap placeholder-img">
+                        <div class="placeholder-inner"><i class="fas fa-car"></i></div>
+                        <div class="cat-overlay">
+                            <p class="cat-ov-brand">—</p>
+                            <h3 class="cat-ov-name">PRÓXIMAMENTE<br><small>NUEVA UNIDAD</small></h3>
+                        </div>
+                    </div>
+                    <div class="cat-info">
+                        <div class="cat-brand">—</div>
+                        <p class="cat-model">Nueva unidad <span>Stock actualizado permanentemente</span></p>
+                        <a href="https://wa.link/vwqf84" target="_blank" class="btn-cat-wa">
+                            <i class="fab fa-whatsapp"></i> Consultar stock
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Placeholder 5 -->
+                <div class="cat-card catalog-extra" data-aos="fade-up" style="--delay:0.32s">
+                    <div class="cat-img-wrap placeholder-img">
+                        <div class="placeholder-inner"><i class="fas fa-car"></i></div>
+                        <div class="cat-overlay">
+                            <p class="cat-ov-brand">—</p>
+                            <h3 class="cat-ov-name">PRÓXIMAMENTE<br><small>NUEVA UNIDAD</small></h3>
+                        </div>
+                    </div>
+                    <div class="cat-info">
+                        <div class="cat-brand">—</div>
+                        <p class="cat-model">Nueva unidad <span>Stock actualizado permanentemente</span></p>
+                        <a href="https://wa.link/vwqf84" target="_blank" class="btn-cat-wa">
+                            <i class="fab fa-whatsapp"></i> Consultar stock
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Placeholder 6 -->
+                <div class="cat-card catalog-extra" data-aos="fade-up" style="--delay:0.4s">
+                    <div class="cat-img-wrap placeholder-img">
+                        <div class="placeholder-inner"><i class="fas fa-car"></i></div>
+                        <div class="cat-overlay">
+                            <p class="cat-ov-brand">—</p>
+                            <h3 class="cat-ov-name">PRÓXIMAMENTE<br><small>NUEVA UNIDAD</small></h3>
+                        </div>
+                    </div>
+                    <div class="cat-info">
+                        <div class="cat-brand">—</div>
+                        <p class="cat-model">Nueva unidad <span>Stock actualizado permanentemente</span></p>
+                        <a href="https://wa.link/vwqf84" target="_blank" class="btn-cat-wa">
+                            <i class="fab fa-whatsapp"></i> Consultar stock
+                        </a>
+                    </div>
+                </div>
+
+            </div><!-- /catalog-grid -->
+
+            <div class="catalog-toggle-wrap">
+                <button class="btn-toggle" id="btnVerMas">Ver más unidades <i class="fas fa-chevron-down"></i></button>
+                <button class="btn-toggle hidden" id="btnVerMenos">Ver menos <i class="fas fa-chevron-up"></i></button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =============== FINANCIACIÓN =============== -->
+    <section class="financing" id="financiacion">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Opciones disponibles</span>
+                <h2 class="section-title">FORMAS DE FINANCIACIÓN</h2>
+                <p class="section-sub">Te ayudamos a encontrar la mejor opción para que puedas llevarte tu auto hoy.</p>
+            </div>
+            <div class="fin-grid" data-aos="fade-up">
+                <div class="fin-card">
+                    <div class="fin-icon">💵</div>
+                    <h3>CONTADO</h3>
+                    <p>La opción más ágil. Cerrá la operación al instante con precio preferencial.</p>
+                </div>
+                <div class="fin-card featured">
+                    <div class="fin-badge">Más elegida</div>
+                    <div class="fin-icon">🏦</div>
+                    <h3>CRÉDITO PRENDARIO</h3>
+                    <p>Financiá con cuotas a tu medida a través de Prendarios.com, con tasa fija o UVA.</p>
+                    <a href="https://www.prendarios.com" target="_blank" class="btn-gold-sm">Simular cuota →</a>
+                </div>
+                <div class="fin-card">
+                    <div class="fin-icon">🔄</div>
+                    <h3>PARTE DE PAGO</h3>
+                    <p>Entregá tu auto usado como parte de pago. Sujeto a evaluación previa.</p>
                 </div>
             </div>
         </div>
-        
-        <div class="footer-bottom">
-            <div class="legal-links">
-                <span>© 2026 VantageStack por Nahuel Martin Lucena</span>
-                <a href="privacy-policy.html">POLÍTICA DE PRIVACIDAD</a>
-                <a href="terms-of-service.html">TÉRMINOS</a>
+    </section>
+
+    <!-- =============== CRÉDITO PRENDARIO =============== -->
+    <section class="prendario" id="prendario">
+        <div class="container">
+            <div class="prendario-grid">
+
+                <!-- Columna izquierda: texto -->
+                <div class="prendario-content" data-aos="fade-right">
+                    <span class="section-tag prendario-tag">Crédito Prendario</span>
+                    <h2 class="prendario-title">FINANCIÁ TU AUTO CON<br><span>PRENDARIOS.COM</span></h2>
+                    <p>Trabajamos en conjunto con Prendarios.com, la plataforma líder en préstamos prendarios de Tucumán. Podés financiar tu vehículo <strong>0 km o usado</strong> con cuotas accesibles y una respuesta inmediata.</p>
+                    <ul class="prendario-list">
+                        <li>
+                            <span class="feat-icon">✓</span>
+                            <div><strong>Tasa fija o UVA</strong><p>Elegí la modalidad que más se adapte a tu situación.</p></div>
+                        </li>
+                        <li>
+                            <span class="feat-icon">✓</span>
+                            <div><strong>Respuesta inmediata</strong><p>Simulá tu cuota al instante y conocé el resultado en minutos.</p></div>
+                        </li>
+                        <li>
+                            <span class="feat-icon">✓</span>
+                            <div><strong>Para 0 km y usados</strong><p>Apto para vehículos nuevos y seminuevos de distintas marcas.</p></div>
+                        </li>
+                        <li>
+                            <span class="feat-icon">✓</span>
+                            <div><strong>Asesoramiento incluido</strong><p>Te guiamos en todo el proceso de solicitud del préstamo.</p></div>
+                        </li>
+                    </ul>
+                    <div class="prendario-btns">
+                        <a href="https://www.prendarios.com" target="_blank" class="btn-pren-dark">Ir a Prendarios.com →</a>
+                        <a href="https://wa.link/vwqf84" target="_blank" class="btn-pren-wa"><i class="fab fa-whatsapp"></i> Consultar por WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: imagen + pasos -->
+                <div class="prendario-visual" data-aos="fade-left">
+                    <div class="prendario-img-wrap">
+                        <img src="prendario-banner.jpeg" alt="Prendarios.com — Financiación de vehículos">
+                    </div>
+                    <div class="prendario-steps">
+                        <div class="pstep">
+                            <span class="pstep-n">1</span>
+                            <div><strong>Simulá tu cuota</strong><p>En prendarios.com en segundos</p></div>
+                        </div>
+                        <div class="pstep">
+                            <span class="pstep-n">2</span>
+                            <div><strong>Recibí respuesta</strong><p>Inmediata y sin trámites complicados</p></div>
+                        </div>
+                        <div class="pstep">
+                            <span class="pstep-n">3</span>
+                            <div><strong>¡Manejá tu auto!</strong><p>Con cuotas adaptadas a vos</p></div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
-            <a href="#hero" class="top-btn" aria-label="Back to top">SUBIR &uarr;</a>
+        </div>
+    </section>
+
+    <!-- =============== OPINIONES =============== -->
+    <section class="reviews" id="opiniones">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag dark">Google Reviews</span>
+                <h2 class="section-title dark">LO QUE DICEN<br>NUESTROS CLIENTES</h2>
+            </div>
+            <div class="reviews-grid" data-aos="fade-up">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Excelente atención desde el primer momento. La gestión fue rapidísima. 100% recomendado."</p>
+                    <div class="review-author"><div class="review-av">ML</div><div><strong>Marcos L.</strong><span>Google Maps</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Transparencia total. La financiación fue sencilla y conseguí buenas cuotas. ¡Muy recomendable!"</p>
+                    <div class="review-author"><div class="review-av">SP</div><div><strong>Sofía P.</strong><span>Google Maps</span></div></div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p>"Vendí mi auto en tiempo récord y conseguí el precio que esperaba. Muy profesionales."</p>
+                    <div class="review-author"><div class="review-av">RG</div><div><strong>Rodrigo G.</strong><span>Google Maps</span></div></div>
+                </div>
+            </div>
+            <div class="maps-embed" data-aos="fade-up">
+                <div class="maps-header">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>San Martín 2162, San Miguel de Tucumán</span>
+                    <a href="https://www.google.com/maps/place/Automotores+usados+SAN+MARTIN+2162/@-26.8241148,-65.229992,17z" target="_blank" class="maps-link">Ver en Google Maps →</a>
+                </div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3561.6!2d-65.2300196!3d-26.8243509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94225c5da541e793%3A0x80665a76688f139f!2sGral.+Jos%C3%A9+de+San+Mart%C3%ADn+2162%2C+T4000+San+Miguel+de+Tucum%C3%A1n%2C+Tucum%C3%A1n!5e0!3m2!1ses!2sar!4v1700000000000"
+                    width="100%" height="380"
+                    style="border:0; border-radius:12px;"
+                    allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Bianchi Automotores en Google Maps">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== REDES SOCIALES =============== -->
+    <section class="social-sec">
+        <div class="container">
+            <div class="social-inner">
+                <div class="social-text" data-aos="fade-right">
+                    <span class="section-tag">Seguinos</span>
+                    <h2 class="section-title">REDES SOCIALES</h2>
+                    <p>Mirá nuestro stock actualizado, novedades y oportunidades de compra en tiempo real.</p>
+                </div>
+                <div class="social-cards" data-aos="fade-left">
+                    <a href="https://www.instagram.com/bianchiautomotores.tuc/" target="_blank" class="social-card instagram">
+                        <div class="soc-icon"><i class="fab fa-instagram"></i></div>
+                        <div class="soc-text"><strong>Instagram</strong><span>@bianchiautomotores.tuc</span></div>
+                        <i class="fas fa-arrow-right soc-arrow"></i>
+                    </a>
+                    <a href="https://www.facebook.com/groups/1494591125089298/user/100005267948943" target="_blank" class="social-card facebook">
+                        <div class="soc-icon"><i class="fab fa-facebook-f"></i></div>
+                        <div class="soc-text"><strong>Facebook</strong><span>Bianchi Automotores</span></div>
+                        <i class="fas fa-arrow-right soc-arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== FAQ =============== -->
+    <section class="faq-sec" id="faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag dark">Preguntas frecuentes</span>
+                <h2 class="section-title dark">¿TENÉS DUDAS?</h2>
+            </div>
+            <div class="faq-list" data-aos="fade-up">
+                <div class="faq-item">
+                    <button class="faq-q">¿Cómo puedo ver los vehículos disponibles?<span class="faq-icon">+</span></button>
+                    <div class="faq-a"><p>Podés ver nuestro stock actualizado en la sección Catálogo de esta misma web, o contactarnos directamente por WhatsApp. También seguinos en Instagram y Facebook donde publicamos constantemente nuevas unidades.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">¿Ofrecen financiación?<span class="faq-icon">+</span></button>
+                    <div class="faq-a"><p>Sí. Trabajamos con crédito prendario a través de Prendarios.com, que financia vehículos 0 km y usados con tasa fija o UVA. También podés entregar tu auto como parte de pago.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">¿Puedo vender mi auto en Bianchi Automotores?<span class="faq-icon">+</span></button>
+                    <div class="faq-a"><p>¡Sí! Compramos autos usados. Te tasamos el vehículo de forma profesional y transparente para que recibas el mejor precio del mercado.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">¿Los vehículos tienen garantía?<span class="faq-icon">+</span></button>
+                    <div class="faq-a"><p>Sí. Todos los vehículos de nuestro catálogo son seleccionados con garantía de procedencia. Nos aseguramos de que cada unidad esté en óptimas condiciones antes de ofrecerla.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q">¿Cuáles son los horarios de atención?<span class="faq-icon">+</span></button>
+                    <div class="faq-a"><p>Atendemos de lunes a viernes de 9:00 a 13:00 y de 16:00 a 19:30, y los sábados de 9:00 a 13:30. También podés contactarnos por WhatsApp en cualquier momento.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== CONTACTO =============== -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="section-tag">Estamos para ayudarte</span>
+                    <h2 class="section-title">CONTACTO</h2>
+                    <p>Completá el formulario y te respondemos a la brevedad, o contactanos directamente por WhatsApp.</p>
+                    <div class="contact-details">
+                        <div class="c-detail"><span class="c-icon">📍</span><div><strong>Dirección</strong><span>San Martín 2162, San Miguel de Tucumán</span></div></div>
+                        <div class="c-detail"><span class="c-icon">📱</span><div><strong>WhatsApp</strong><span>+54 9 381 467 0641</span></div></div>
+                        <div class="c-detail"><span class="c-icon">🕐</span><div><strong>Horario</strong><span>Lun–Vie: 9:00–13:00 / 16:00–19:30</span><span>Sábados: 9:00–13:30</span></div></div>
+                    </div>
+                    <a href="https://wa.link/vwqf84" target="_blank" class="btn-wa full-w">
+                        <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+                    </a>
+                </div>
+                <div class="contact-form-wrap" data-aos="fade-left">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="f-name">Nombre completo *</label>
+                            <input type="text" id="f-name" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="f-phone">Teléfono *</label>
+                                <input type="tel" id="f-phone" placeholder="381 000-0000" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="f-email">Email</label>
+                                <input type="email" id="f-email" placeholder="tu@email.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="f-interest">¿Qué te interesa?</label>
+                            <select id="f-interest">
+                                <option value="">Seleccioná una opción</option>
+                                <option>Comprar un vehículo</option>
+                                <option>Vender mi vehículo</option>
+                                <option>Consulta sobre financiación</option>
+                                <option>Tasación de mi auto</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="f-msg">Mensaje</label>
+                            <textarea id="f-msg" rows="4" placeholder="Contanos tu consulta..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+                        </button>
+                        <p class="form-note">* También podés contactarnos directamente por WhatsApp.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =============== FOOTER =============== -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="LOGO.png" alt="Bianchi Automotores" class="footer-logo">
+                <p>Agencia de compra y venta de vehículos usados en San Miguel de Tucumán.</p>
+                <div class="footer-socials">
+                    <a href="https://www.instagram.com/bianchiautomotores.tuc/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/groups/1494591125089298/user/100005267948943" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.link/vwqf84" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>SECCIONES</h4>
+                <ul>
+                    <li><a href="#nosotros">Quiénes Somos</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#financiacion">Financiación</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>CONTACTO</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i><span>San Martín 2162, Tucumán</span></li>
+                    <li><i class="fab fa-whatsapp"></i><span>+54 9 381 467 0641</span></li>
+                    <li><i class="fas fa-clock"></i><span>Lun–Vie: 9–13 / 16–19:30</span></li>
+                    <li><i class="fas fa-clock"></i><span>Sáb: 9–13:30</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2025 Bianchi Automotores. Todos los derechos reservados. San Miguel de Tucumán, Argentina.</p>
+                <p style="margin-top:6px; font-size:0.75rem; color:rgba(255,255,255,0.2);">Creado por <strong style="color:rgba(255,255,255,0.35);">Vantage Stack</strong></p>
+            </div>
         </div>
     </footer>
 
-    <!-- CDN Dependencies -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- WhatsApp Flotante -->
+    <a href="https://wa.link/vwqf84" class="wa-float" target="_blank" id="wa-float" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
     <script src="script.js"></script>
 </body>
 </html>
