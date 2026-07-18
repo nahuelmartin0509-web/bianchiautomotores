@@ -299,7 +299,9 @@ button { font-family: var(--font-body); cursor: pointer; }
 
 /* Ocultar extras por defecto */
 .catalog-extra { display: none; }
+.catalog-mobile-extra { display: block; } /* visible en PC, oculto en móvil */
 .catalog-grid.expanded .catalog-extra { display: block; }
+.catalog-grid.expanded .catalog-mobile-extra { display: block; }
 
 .catalog-toggle-wrap { text-align: center; }
 
@@ -732,8 +734,10 @@ textarea { resize: vertical; min-height: 110px; }
     .about-grid, .prendario-grid, .social-inner, .contact-grid { grid-template-columns: 1fr; }
     .about-cards, .fin-grid, .reviews-grid { grid-template-columns: 1fr; }
     .form-row { grid-template-columns: 1fr; }
-    /* Catálogo: 2 columnas en móvil mediano */
-    .catalog-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    /* Catálogo móvil: 2 columnas, ocultar CAT5-CAT6 hasta expandir */
+    .catalog-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .catalog-mobile-extra { display: none; }
+    .catalog-grid.expanded .catalog-mobile-extra { display: block; }
     .prendario-title { font-size: 2rem; }
     .btn-pren-dark, .btn-pren-wa { width: 100%; justify-content: center; }
 }
@@ -743,6 +747,6 @@ textarea { resize: vertical; min-height: 110px; }
     .section-title { font-size: 2.2rem; }
     .footer-grid { grid-template-columns: 1fr; }
     .wa-float { width: 50px; height: 50px; font-size: 1.4rem; bottom: 18px; right: 18px; }
-    /* Catálogo: 1 columna en móvil pequeño */
-    .catalog-grid { grid-template-columns: 1fr; }
+    /* Catálogo: mantener 2 columnas en móvil pequeño */
+    .catalog-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
 }
